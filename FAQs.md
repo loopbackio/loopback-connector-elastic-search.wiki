@@ -5,30 +5,25 @@ I don't see any reference of where the model-config.json is modified
 Let's say your model-config looks like:
 ```
 {
-    "_meta": {
-        "sources": [
-            "../common/models",
-            "./models"
-        ]
-    },
+    ...
     "User": {
         "dataSource": "db"
     },
     "AccessToken": {
         "dataSource": "db",
-        "public": false
+        ...
     },
     "ACL": {
         "dataSource": "db",
-        "public": false
+        ...
     },
     "RoleMapping": {
         "dataSource": "db",
-        "public": false
+        ...
     },
     "Role": {
         "dataSource": "db",
-        "public": false
+        ...
     },
     "UserModel": {
         "dataSource": "db"
