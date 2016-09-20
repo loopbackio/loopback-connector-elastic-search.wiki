@@ -32,7 +32,6 @@ Let's say your model-config looks like:
 ```
 
 Since each of the following sample datasource files define the name of the datasource to be `db` ... there is nothing for you to change!
-- https://github.com/strongloop-community/loopback-connector-elastic-search/blob/master/examples/server/datasources.json#L2
 - https://github.com/strongloop-community/loopback-connector-elastic-search/blob/master/examples/server/datasources.sample-es-plain-1.js#L2
 - https://github.com/strongloop-community/loopback-connector-elastic-search/blob/master/examples/server/datasources.sample-es-plain-2.js#L2
 - https://github.com/strongloop-community/loopback-connector-elastic-search/blob/master/examples/server/datasources.sample-es-ssl-1.js#L2
