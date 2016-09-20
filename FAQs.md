@@ -1,5 +1,5 @@
 #### Question
-In the example I don't see any reference of where the model-config.json is modified
+> In the example I don't see any reference of where the `model-config.json` is modified
 
 #### Answer
 Let's say your model-config looks like:
