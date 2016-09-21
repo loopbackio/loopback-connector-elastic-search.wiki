@@ -1,4 +1,4 @@
-#### Question
+#### Question1
 > In the example I don't see any reference of where the `model-config.json` is modified
 
 #### Answer
@@ -64,3 +64,16 @@ BUT if you're looking at https://github.com/strongloop-community/loopback-connec
     }
 }
 ```
+
+
+#### Question2
+> Why aren't multiple indexes supported or why is the name of ONE index required for the setup? Seems strange to me.
+
+#### Answer
+When the project started, the simplistic thinking was:
+- one `index` in ES is similar to one database in mongodb
+- one `type` in ES is similar to one collection in mongodb
+
+ES usecases are bound to be more diverse than that, so the connector too should evolve.
+
+[Issue #47](https://github.com/strongloop-community/loopback-connector-elastic-search/issues/47) is an example where a community user attemtps to offer a solution and discussion is ongoing at the moment.
