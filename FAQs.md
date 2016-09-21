@@ -1,3 +1,7 @@
+### FAQs Index:
+- [In the example I don't see any reference of where the `model-config.json` is modified](#question1)
+- [Why aren't multiple indexes supported or why is the name of ONE index required for the setup? Seems strange to me.](#question2)
+
 #### Question1
 > In the example I don't see any reference of where the `model-config.json` is modified
 
