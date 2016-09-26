@@ -81,3 +81,6 @@ When the project started, the simplistic thinking was:
 ES usecases are bound to be more diverse than that, so the connector too should evolve.
 
 [Issue #47](https://github.com/strongloop-community/loopback-connector-elastic-search/issues/47) is an example where a community user attemtps to offer a solution and discussion is ongoing at the moment.
+
+##### Update
+Multiple indexes supported since release v1.1.0. But please be aware that dynamix indexes: [Issue #47](https://github.com/strongloop-community/loopback-connector-elastic-search/issues/47) are still different and more advanced and not implemented.
